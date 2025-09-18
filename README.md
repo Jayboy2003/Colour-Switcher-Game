@@ -1,4 +1,4 @@
-# Color Switcher Game
+# Colour-Switcher-Game
 
 Small static web project that demonstrates changing the page background, heading color, and font via simple DOM buttons.
 
